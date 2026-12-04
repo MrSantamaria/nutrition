@@ -72,7 +72,9 @@ Richer, special-occasion meals outside the modular bowl system. Still tracked he
 | Classic Rice Pilaf | ~3/4 cup | 4g | 34g | 6g | ~210 | [→](../indulgent/classic-rice-pilaf.md) |
 | Jamaican Shredded Beef & Sweet Potato Chili (chili only) | ~1/8 batch | 43g | 64g | 28g | ~680 | [→](../indulgent/jamaican-shredded-beef-sweet-potato-chili.md) |
 | Honey Butter Cornbread (chili side) | 1 square (1/9) | 5g | 30g | 12g | ~250 | [→](../indulgent/jamaican-shredded-beef-sweet-potato-chili.md#side-honey-butter-cornbread-bake-fresh-day-of) |
-| Corn Potato Chowder with Ham (Mom's) | ~1.5 cups (1/18 batch) | 23g | 39g | 17g | ~390 | [→](../indulgent/corn-potato-chowder-ham.md) |
+| Mom's Corn Potato Chowder (original, 2% milk) | ~1.5 cups (1/16 batch) | 15g | 42g | 14g | ~340 | [→](../indulgent/corn-potato-chowder.md#original-recipe) |
+| Mom's Corn Potato Chowder + ham (2% milk) | ~1.5 cups (1/18 batch) | 18g | 38g | 13g | ~330 | [→](../indulgent/corn-potato-chowder.md#addition-ham) |
+| Mom's Corn Potato Chowder + ham + healthier swaps | ~1.5 cups (1/18 batch) | 23g | 39g | 17g | ~390 | [→](../indulgent/corn-potato-chowder.md#healthier-swaps) |
 
 ---
 
