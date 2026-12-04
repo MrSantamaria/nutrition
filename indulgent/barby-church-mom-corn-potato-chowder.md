@@ -9,6 +9,20 @@ Barby Church Mom's corn potato chowder. Barby lost the written recipe and makes 
 memory, and has adjusted it to her taste over the years. It's a **chowder, not
 a soup** — thick and chunky.
 
+> *Hello my son.* I've lost the written recipe to the corn potato chowder,
+> but I make it from memory. I also only make it in giant batches, so feel
+> free to halve the recipe. I've altered it a little to my taste.
+>
+> …
+>
+> Let me know if this makes sense. *Have fun cooking it up! Yummy 😋*
+>
+> — Barby
+
+Barby sent this when Diego asked for the recipe. Her measurements are "eyeball
+it" in places, so this recipe is less about exact numbers and more about
+making it the way she does.
+
 Below the original are two optional sections: a **ham addition**, and
 **healthier swaps** that cut fat and add protein.
 
