@@ -1,11 +1,11 @@
-# Mom's Corn Potato Chowder
+# Barby Church Mom's Corn Potato Chowder
 
 **Category:** Indulgent / off-plan meal — family comfort food, not health-optimized
 **Method:** Stovetop, one big pot (8+ quart)
-**Yield:** ~16 bowls (~1.5 cups each) — Mom only makes giant batches, so feel free to halve it
+**Yield:** ~16 bowls (~1.5 cups each) — Barby only makes giant batches, so feel free to halve it
 **Effort:** Easy — mostly peeling/cubing potatoes, then stirring
 
-Mom's corn potato chowder. She lost the written recipe and makes it from
+Barby Church Mom's corn potato chowder. Barby lost the written recipe and makes it from
 memory, and has adjusted it to her taste over the years. It's a **chowder, not
 a soup** — thick and chunky.
 
@@ -20,7 +20,7 @@ Below the original are two optional sections: a **ham addition**, and
 
 - 1 lb bacon
 - 1 large onion, chopped
-- 1 jalapeño, chopped — **wear gloves, don't inhale, and don't touch your eyes**. Mom makes it with and without (see Heat below).
+- 1 jalapeño, chopped — **wear gloves, don't inhale, and don't touch your eyes**. Barby makes it with and without (see Heat below).
 - 5 lb potatoes, peeled and cubed
 - 2 cans corn — **don't drain them**
 - 2 cans stewed tomatoes — the kind with little tomato pieces, not puréed
@@ -34,9 +34,9 @@ Below the original are two optional sections: a **ham addition**, and
 2. In the pot you'll make the chowder in, fry the bacon. Set it aside.
 3. In the bacon grease, sauté the onion and jalapeño until soft.
 4. Add the potatoes, the corn (with its liquid), and the tomatoes to the onion mixture. Turn the heat to **low** and cover. It steams for about 30 min. Keep an eye on it so the potatoes don't stick and burn.
-5. Once the potatoes start getting a little soft, add the milk or half n half. There's no exact amount — eyeball how soupy you want it. Mom adds a lot because there are a lot of chunks.
+5. Once the potatoes start getting a little soft, add the milk or half n half. There's no exact amount — eyeball how soupy you want it. Barby adds a lot because there are a lot of chunks.
 6. Simmer on **medium** about 30 min, until the potatoes are fully cooked and fork tender.
-7. Add the cubed Velveeta and stir so it melts and nothing sticks. Eyeball this too. The written recipe called for an astronomical amount, and Mom cut back to about half a block. ("Still a lot. I know.")
+7. Add the cubed Velveeta and stir so it melts and nothing sticks. Eyeball this too. The written recipe called for an astronomical amount, and Barby cut back to about half a block. ("Still a lot. I know.")
 8. Taste, then add salt and pepper. The cheese is salty, so it's easy to over-salt.
 9. Crumble the bacon and mix it in, or use it as a topping.
 
